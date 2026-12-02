@@ -12,7 +12,7 @@ Under the hood, Web Remote runs its own screen-capture/input-injection helper pr
 
 ## Start a session
 
-Open a device that is online and approved, then choose **Web Remote**. The session opens in a new tab. A device showing the **Instant push** badge normally connects within a few seconds. A device that is only polling picks up the session request at its next check-in, so the first connection can take up to about a minute. See [Instant push](/kb/getting-started/architecture-overview/#instant-push).
+Open a device that is online and approved, then choose **Web Remote**. The session opens in a new tab. A device showing the **Instant push** badge normally connects within a few seconds. See [Instant push](/kb/getting-started/architecture-overview/#instant-push).
 
 Web Remote can connect to:
 
@@ -41,7 +41,7 @@ Windows deliberately ignores a Ctrl+Alt+Delete that software types, so a normal 
 ## If the screen is blank or unavailable
 
 - **"The remote screen isn't available right now."** (agent 0.4.9 and later) A notice appears at the top of the viewer about two to three seconds after capture stops working. The usual cause is an **RDP session whose client window is minimized or disconnected**: Windows stops drawing a session when its RDP client is minimized, and refuses screen capture and mouse and keyboard input for it. Restore the RDP window and the screen comes back on its own within a second or two, with no reconnect. This applies to RDP sessions on physical machines as well as virtual machines and Windows 365. Beacon cannot see or control such a session while Windows is not drawing it.
-- **Gray or black on a server or virtual machine that only has a virtual display.** Agents 0.4.3 and later fall back to a different capture method (DXGI Desktop Duplication) when ordinary capture fails, which covers machines whose only display is a Remote Display Adapter. An older agent shows a gray screen. Update the agent.
+- **Gray or black on a server or virtual machine that only has a virtual display.** The agent falls back to a different capture method (DXGI Desktop Duplication) when ordinary capture fails, which covers machines whose only display is a Remote Display Adapter. If you still see a gray screen, update the agent to the latest version.
 - **Zoomed in, cropped, or clicks land in the wrong place** on a machine with display scaling above 100%, such as an RDP session from a scaled laptop. Fixed in agent 0.4.5. Update the agent.
 - **The screen shows but typing and clicking do nothing in one window.** If that window was started with **Run as administrator**, Windows silently blocks input to it from a normal session. Use [Elevate](/kb/remote-access/web-remote-elevate/), or close the elevated window.
 

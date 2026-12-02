@@ -18,7 +18,7 @@ A notification raised when a monitor's condition is met for the required sustain
 
 ## Check-in
 
-The periodic HTTPS POST the agent makes to the Beacon Worker, about every 60 seconds, or every 4 minutes while its [instant-push](/kb/getting-started/architecture-overview/#instant-push) connection is open. Each check-in delivers device metrics and receives any pending commands.
+The periodic HTTPS POST the agent makes to the Beacon Worker, every 4 minutes while its [instant-push](/kb/getting-started/architecture-overview/#instant-push) connection is open, and immediately when the Worker wakes it. Each check-in delivers device metrics and receives any pending commands.
 
 ## Check type
 

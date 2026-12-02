@@ -12,7 +12,7 @@ Remote Shell is text-only. For graphical, mouse-and-keyboard control of a Window
 
 ## Start a session
 
-Open a device that is online and approved, then choose **Remote Shell**. Keep the browser tab open while using the session. A device showing the **Instant push** badge normally attaches within a few seconds; a device that is only polling picks the session up at its next check-in, up to about a minute later. See [Instant push](/kb/getting-started/architecture-overview/#instant-push).
+Open a device that is online and approved, then choose **Remote Shell**. Keep the browser tab open while using the session. A device showing the **Instant push** badge normally attaches within a few seconds. See [Instant push](/kb/getting-started/architecture-overview/#instant-push).
 
 Beacon runs the shell with the agent's service identity. Treat it as a privileged administrative session and use the same change controls you apply to direct command execution.
 
