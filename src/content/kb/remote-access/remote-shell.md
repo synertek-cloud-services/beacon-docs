@@ -18,7 +18,7 @@ Beacon runs the shell with the agent's service identity. Treat it as a privilege
 
 ## Beta support
 
-Linux and Windows Remote Shell are confirmed on real hardware. Windows opens PowerShell 5.1 running as `NT AUTHORITY\SYSTEM`. macOS is unvalidated. A connection that remains at **Connecting…** beyond a check-in interval should be investigated with the agent log and browser console/network details.
+Linux Remote Shell is supported and confirmed on real hardware. Windows Remote Shell is experimental: it works on Windows Server, but terminal output alignment is currently offset. Windows opens PowerShell 5.1 running as `NT AUTHORITY\SYSTEM`. macOS is unvalidated. A connection that remains at **Connecting…** beyond a check-in interval should be investigated with the agent log and browser console/network details.
 
 ## Session hygiene
 
