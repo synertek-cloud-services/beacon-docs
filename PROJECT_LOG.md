@@ -1,5 +1,17 @@
 # Project Log
 
+## Session 5 — 2026-12-02 to 2026-12-09
+
+### What was completed
+
+**Consistency pass with runbeacon.net and the beacon repo docs** (no previous-version or fallback wording anywhere)
+- `getting-started/architecture-overview.md`, `resources/glossary.md`, `troubleshooting/best-practices.md`: check-ins described only as current behavior (4-minute check-ins with instant push). Removed 60s polling and fallback wording; pre-0.4.1 was testing and isn't documented.
+- `remote-access/web-remote.md`: sign-in screen when nobody is signed in; Console in the Windows Server session picker.
+- `getting-started/what-is-beacon.md`, `remote-access/remote-shell.md`: Windows Remote Shell is **experimental** (works on Windows Server, `dir` tested in the browser shell; terminal output alignment is offset). The two pages had contradicted each other (unvalidated vs confirmed). Matches Beacon PR #279.
+
+### Next steps
+- When the Windows shell offset is fixed and the close/cleanup checklist passes on Windows, change both pages to supported (and Beacon's `BETA_PLATFORM_SUPPORT.md`).
+
 ## Session 4 — 2026-11-26
 
 ### What was completed
