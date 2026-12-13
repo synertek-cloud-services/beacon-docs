@@ -1,4 +1,13 @@
-# Beacon Docs — Claude Instructions
+# Beacon Docs — Agent Instructions
+
+Single source of truth for Claude Code, Codex and any other agent.
+
+## Start here
+
+1. Read `~/projects/estate/ESTATE.md` (private repo `synertek-cloud-services/estate`; `git pull` first) for where this site deploys and which Cloudflare account owns it. Do not copy estate facts into this file.
+2. Read the newest entry in `PROJECT_LOG.md`. Append a dated entry when you finish meaningful work.
+3. Read `STYLE.md` before touching design or CSS.
+4. This repo is PUBLIC. No secrets, tokens or private estate details in commits.
 
 ## Project overview
 
@@ -8,7 +17,9 @@ Repo: `https://github.com/synertek-cloud-services/beacon-docs`
 
 ## Rules
 
-- Do NOT add `Co-Authored-By` or any AI-attribution lines to commits
+- Do NOT add `Co-Authored-By` or any AI-attribution lines to commits or PR bodies; commits carry Jeremy identity only
+- Work on a branch and open a PR; do not push to `main`
+- Docs content must describe current product behavior only (no previous-version or fallback wording); match the `beacon` repo and runbeacon.net
 - Never commit `.envrc` — it contains live Cloudflare credentials
 - Do not embed tokens in git remote URLs (`https://user:TOKEN@...`) — blocked by safety classifier. Use `gh auth git-credential` instead
 
@@ -115,7 +126,7 @@ const firstHref = catArticles[0]?.id
 
 ## Deployment
 
-**Cloudflare account:** `jeremys@synertekcs.com` (ID: `8fefd04d62780c1624579795cb08f891`)
+**Cloudflare account:** Synertek (`jeremys@synertekcs.com`); account ID is in the gitignored `.envrc` and the deploy workflow. Run `wrangler whoami` before any manual deploy.
 **CF Pages project name:** `beacon-docs`
 **Custom domain:** `docs.runbeacon.net` (set in CF dashboard)
 
@@ -126,8 +137,8 @@ pnpm run build
 wrangler pages deploy dist --project-name=beacon-docs
 ```
 
-**CI/CD:** `.github/workflows/deploy.yml` — triggers on push to `main`.
-Uses `cloudflare/wrangler-action@v3` with `accountId: 8fefd04d62780c1624579795cb08f891`.
+**CI/CD:** `.github/workflows/deploy.yml` runs on push and PR to `main` (`cloudflare/wrangler-action@v3`).
+**Discrepancy to resolve:** ESTATE.md records beacon-docs as manual deploys only. After merging, verify on https://docs.runbeacon.net that the change is live; if not, deploy by hand with `--branch main`.
 API token stored as GitHub secret `CLOUDFLARE_API_TOKEN`.
 
 **`wrangler.toml` for Pages is minimal** — `account_id` is NOT supported for Pages projects:
@@ -143,4 +154,4 @@ pages_build_output_dir = "dist"
 
 ## Content status
 
-32 articles across all 9 categories, all with full content — no stub placeholders remain. `remote-access` (7 articles) and `using-beacon`/`administration` were most recently expanded to cover Web Remote (consent, Elevate, multi-monitor/session targeting, file transfer/clipboard), Software Management, Reports, Network Discovery, Patch Management, and Entra ID SSO setup, none of which existed in the docs before 2026-08-26.
+33 articles across all 9 categories, all with full content — no stub placeholders remain. `remote-access` (7 articles) and `using-beacon`/`administration` were most recently expanded to cover Web Remote (consent, Elevate, multi-monitor/session targeting, file transfer/clipboard), Software Management, Reports, Network Discovery, Patch Management, and Entra ID SSO setup, none of which existed in the docs before 2026-08-26.
