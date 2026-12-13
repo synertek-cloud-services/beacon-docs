@@ -1,6 +1,6 @@
 # Beacon Docs — Agent Instructions
 
-Single source of truth for Claude Code, Codex and any other agent (`CLAUDE.md` imports this file).
+Single source of truth for Claude Code, Codex and any other agent.
 
 ## Start here
 
