@@ -2,7 +2,7 @@
 title: Web Remote
 category: remote-access
 order: 2
-updated: 2026-11-26
+updated: 2026-12-16
 tags: [web-remote, remote-desktop, screen-share]
 ---
 
@@ -55,4 +55,4 @@ Web Remote is Windows-only. It does not currently support:
 
 ## Beta support
 
-Core Web Remote (connect, control, disconnect), multi-monitor switching, the sign-in-screen console connection, Ctrl+Alt+Delete, and RDP sessions are confirmed on real hardware: Windows 11 laptops and VMs and Windows Server 2022, including virtual-display machines. Elevate is confirmed for an administrator console user; a standard (non-administrator) console user, file transfer, and the end-user consent prompt on screen have not yet been exercised on real hardware. See [Troubleshooting](/kb/troubleshooting/best-practices/) if a session won't connect.
+Core Web Remote (connect, control, disconnect), multi-monitor switching, the sign-in-screen console connection, Ctrl+Alt+Delete, RDP sessions, and file upload and download are confirmed on real hardware: Windows 11 laptops and VMs and Windows Server 2022, including virtual-display machines. Elevate is confirmed for an administrator console user; a standard (non-administrator) console user and the end-user consent prompt on screen have not yet been exercised on real hardware. See [Troubleshooting](/kb/troubleshooting/best-practices/) if a session won't connect.

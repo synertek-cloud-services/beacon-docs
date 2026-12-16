@@ -1,5 +1,9 @@
 # Project Log
 
+## Session 6 — 2026-12-16
+
+Fixed stale status: the FAQ denied graphical remote control, file transfer was listed as unconfirmed, and the home footer showed an old version number.
+
 ## Session 5 — 2026-12-02 to 2026-12-09
 
 ### What was completed

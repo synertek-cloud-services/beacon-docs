@@ -2,7 +2,7 @@
 title: Frequently Asked Questions
 category: resources
 order: 2
-updated: 2026-08-05
+updated: 2026-12-16
 tags: [faq, beta, self-hosting]
 ---
 
@@ -22,7 +22,7 @@ No. The agent checks in over outbound HTTPS. Remote Shell also attaches outbound
 
 ## Does Beacon provide remote desktop or RDP tunneling?
 
-No. The beta provides Remote Shell. It has no RustDesk integration, graphical remote-control feature, RDP tunnel, or generic TCP tunnel.
+Beacon provides [Web Remote](/kb/remote-access/web-remote/), browser-based graphical control of Windows endpoints, alongside Remote Shell. It does not provide RDP tunneling or a generic TCP tunnel.
 
 ## Can I integrate with an external tool through an API?
 

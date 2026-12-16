@@ -2,7 +2,7 @@
 title: What is Beacon?
 category: getting-started
 order: 1
-updated: 2026-08-05
+updated: 2026-12-16
 tags: [overview, beta, open-source]
 ---
 
@@ -17,12 +17,12 @@ Beacon is a **technical beta**. Windows and Linux are the current practical depl
 - Policy monitors for disk, CPU, memory, offline state, antivirus, file size, ping, process, Windows service, and software changes.
 - Alerting with in-dashboard state, monitor-level notification controls, email providers, and webhooks.
 - Reusable Components, Quick Jobs, scheduled one-time jobs, variables and secrets, and command history.
-- Remote Shell through an outbound relay; Windows patch scanning, approval, policy scheduling, and reboot handling.
+- Web Remote (browser-based graphical control of Windows) and Remote Shell through an outbound relay; Windows patch scanning, approval, policy scheduling, and reboot handling.
 - Local users, Microsoft Entra ID SSO, `readonly` / `technician` / `admin` roles, activity logging, branding, and dashboards.
 
 ## Important beta boundaries
 
-Beacon does not claim equal capability on every platform. Linux Remote Shell is supported, while Windows Remote Shell is experimental (it works on Windows Server, but terminal output alignment is currently offset). Windows patch management is Windows-only. Several monitor and notification workflows are experimental. macOS is broadly unvalidated. There is no RustDesk integration or native RDP tunneling in this beta.
+Beacon does not claim equal capability on every platform. Linux Remote Shell is supported, while Windows Remote Shell is experimental (it works on Windows Server, but terminal output alignment is currently offset). Windows patch management is Windows-only. Several monitor and notification workflows are experimental. macOS is broadly unvalidated. There is no native RDP tunneling in this beta.
 
 ## Next steps
 

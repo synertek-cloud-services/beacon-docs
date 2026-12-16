@@ -2,7 +2,7 @@
 title: "Web Remote: File Transfer and Clipboard"
 category: remote-access
 order: 6
-updated: 2026-08-26
+updated: 2026-12-16
 tags: [web-remote, file-transfer, clipboard]
 ---
 
@@ -13,7 +13,7 @@ The Web Remote toolbar can also move data between your machine and the remote se
 The Web Remote toolbar can move files in both directions between your machine and the remote session:
 
 - **Upload** sends a file straight to the signed-in user's Desktop on the remote machine. There's no destination picker — it always lands on the Desktop.
-- **Download** opens a remote directory browser (pick a drive, then descend into folders) so you can locate and pull a file back to your own machine.
+- **Download** opens a remote directory browser (open the Desktop, Documents or Downloads shortcut, or pick a drive, then descend into folders) so you can locate and pull a file back to your own machine.
 
 ## Clipboard paste
 
@@ -23,6 +23,6 @@ There is no remote-to-local direction: content copied on the remote machine does
 
 ## Beta support
 
-File transfer has not yet been confirmed on real hardware (cross-compile-verified only). Clipboard paste is part of the core Web Remote path confirmed on real hardware.
+Upload and Download are confirmed on real Windows hardware. Clipboard paste is part of the core Web Remote path confirmed on real hardware.
 
 See [Web Remote](/kb/remote-access/web-remote/) for the rest of the feature.
